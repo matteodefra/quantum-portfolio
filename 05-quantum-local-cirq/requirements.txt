@@ -1,0 +1,6 @@
+cirq-core>=1.4
+autograd>=1.6
+networkx>=3.0
+numpy>=1.26
+scipy>=1.11
+pytest

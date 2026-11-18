@@ -1,0 +1,106 @@
+{
+ "cz_fidelity": 0.9864959785587126,
+ "part_a": [
+  {
+   "n": 4,
+   "cz_direct": 6,
+   "cz_lc": 3,
+   "fidelity_direct": 0.9205705423183127,
+   "fidelity_lc": 0.9597941527226105,
+   "model_direct": 0.9216624949225086,
+   "model_lc": 0.96003254888702
+  }
+ ],
+ "part_b": [
+  {
+   "n": 20,
+   "family": "star (GHZ, min-edge form)",
+   "edges": 19,
+   "predicted_fidelity": 0.772344511541433
+  },
+  {
+   "n": 20,
+   "family": "complete K_n (GHZ, direct)",
+   "edges": 190,
+   "predicted_fidelity": 0.07552846300882285
+  },
+  {
+   "n": 20,
+   "family": "cycle",
+   "edges": 20,
+   "predicted_fidelity": 0.7619147546975169
+  },
+  {
+   "n": 20,
+   "family": "random 3-regular (expander)",
+   "edges": 30,
+   "predicted_fidelity": 0.665058082494268
+  },
+  {
+   "n": 20,
+   "family": "random 6-regular (expander)",
+   "edges": 60,
+   "predicted_fidelity": 0.4423022530909526
+  },
+  {
+   "n": 50,
+   "family": "star (GHZ, min-edge form)",
+   "edges": 49,
+   "predicted_fidelity": 0.5136539598707175
+  },
+  {
+   "n": 50,
+   "family": "complete K_n (GHZ, direct)",
+   "edges": 1225,
+   "predicted_fidelity": 5.844750992185843e-08
+  },
+  {
+   "n": 50,
+   "family": "cycle",
+   "edges": 50,
+   "predicted_fidelity": 0.5067175657832211
+  },
+  {
+   "n": 50,
+   "family": "random 3-regular (expander)",
+   "edges": 75,
+   "predicted_fidelity": 0.36070232326294377
+  },
+  {
+   "n": 50,
+   "family": "random 6-regular (expander)",
+   "edges": 150,
+   "predicted_fidelity": 0.13010616600728517
+  },
+  {
+   "n": 100,
+   "family": "star (GHZ, min-edge form)",
+   "edges": 99,
+   "predicted_fidelity": 0.26027748420060237
+  },
+  {
+   "n": 100,
+   "family": "complete K_n (GHZ, direct)",
+   "edges": 4950,
+   "predicted_fidelity": 5.913301368253355e-30
+  },
+  {
+   "n": 100,
+   "family": "cycle",
+   "edges": 100,
+   "predicted_fidelity": 0.2567626914732731
+  },
+  {
+   "n": 100,
+   "family": "random 3-regular (expander)",
+   "edges": 150,
+   "predicted_fidelity": 0.13010616600728517
+  },
+  {
+   "n": 100,
+   "family": "random 6-regular (expander)",
+   "edges": 300,
+   "predicted_fidelity": 0.01692761443311525
+  }
+ ]
+}

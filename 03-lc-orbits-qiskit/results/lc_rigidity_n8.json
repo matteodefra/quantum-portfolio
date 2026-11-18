@@ -1,0 +1,101 @@
+[
+ {
+  "name": "cycle C8",
+  "edges": 8,
+  "min_edges": 8,
+  "edge_ratio": 1.0,
+  "max_degree": 2,
+  "min_max_degree": 2,
+  "orbit_size": 2932,
+  "min_balanced_cut_rank": 2,
+  "truncated": false
+ },
+ {
+  "name": "grid 2x4",
+  "edges": 10,
+  "min_edges": 8,
+  "edge_ratio": 0.8,
+  "max_degree": 3,
+  "min_max_degree": 2,
+  "orbit_size": 2932,
+  "min_balanced_cut_rank": 2,
+  "truncated": false
+ },
+ {
+  "name": "random tree",
+  "edges": 7,
+  "min_edges": 7,
+  "edge_ratio": 1.0,
+  "max_degree": 3,
+  "min_max_degree": 3,
+  "orbit_size": 139,
+  "min_balanced_cut_rank": 1,
+  "truncated": false
+ },
+ {
+  "name": "cube Q3 (3-regular expander)",
+  "edges": 12,
+  "min_edges": 12,
+  "edge_ratio": 1.0,
+  "max_degree": 3,
+  "min_max_degree": 3,
+  "orbit_size": 532,
+  "min_balanced_cut_rank": 2,
+  "truncated": false
+ },
+ {
+  "name": "random 3-regular #0",
+  "edges": 12,
+  "min_edges": 12,
+  "edge_ratio": 1.0,
+  "max_degree": 3,
+  "min_max_degree": 3,
+  "orbit_size": 3156,
+  "min_balanced_cut_rank": 3,
+  "truncated": false
+ },
+ {
+  "name": "random 3-regular #1",
+  "edges": 12,
+  "min_edges": 10,
+  "edge_ratio": 0.8333333333333334,
+  "max_degree": 3,
+  "min_max_degree": 3,
+  "orbit_size": 680,
+  "min_balanced_cut_rank": 2,
+  "truncated": false
+ },
+ {
+  "name": "random 3-regular #2",
+  "edges": 12,
+  "min_edges": 12,
+  "edge_ratio": 1.0,
+  "max_degree": 3,
+  "min_max_degree": 3,
+  "orbit_size": 3156,
+  "min_balanced_cut_rank": 3,
+  "truncated": false
+ },
+ {
+  "name": "random 4-regular #0",
+  "edges": 16,
+  "min_edges": 10,
+  "edge_ratio": 0.625,
+  "max_degree": 4,
+  "min_max_degree": 3,
+  "orbit_size": 3092,
+  "min_balanced_cut_rank": 3,
+  "truncated": false
+ },
+ {
+  "name": "random 4-regular #1",
+  "edges": 16,
+  "min_edges": 10,
+  "edge_ratio": 0.625,
+  "max_degree": 4,
+  "min_max_degree": 3,
+  "orbit_size": 3092,
+  "min_balanced_cut_rank": 3,
+  "truncated": false
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "d": 2,
+  "r": 0,
+  "window": false,
+  "params": 26,
+  "quantum_chsh": 2.000000231371094
+ },
+ {
+  "d": 2,
+  "r": 1,
+  "window": true,
+  "params": 52,
+  "quantum_chsh": 2.82842648394647
+ },
+ {
+  "d": 3,
+  "r": 1,
+  "window": false,
+  "params": 76,
+  "quantum_chsh": 2.000000102483472
+ },
+ {
+  "d": 3,
+  "r": 2,
+  "window": true,
+  "params": 114,
+  "quantum_chsh": 2.828279327227674
+ }
+]
