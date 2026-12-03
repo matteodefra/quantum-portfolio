@@ -1,9 +1,10 @@
 # Quantum portfolio: graph states, MBQC, qLDPC codes and distributed quantum computing
 
-Six small, tested projects. Each project uses one main library and connects to a research
+Seven small, tested projects. Each project uses one main library and connects to a research
 direction: measurement-based quantum computation (MBQC), expander graphs and qLDPC codes,
 local complementation (LC) of graph states, and quantum vs classical separations in the
-LOCAL model of distributed computing.
+LOCAL model of distributed computing. Project 07 adds probes for peaked circuits, temporal graphs
+and QEC decoding complexity.
 
 | # | Project | Library | Basics | Speculative research |
 |---|---------|---------|--------|----------------------|
@@ -13,6 +14,7 @@ LOCAL model of distributed computing.
 | 04 | [Expander graph states](04-expander-graph-states-pennylane) | PennyLane | cut entropy, noise, trainable MBQC angles | routing two Bell pairs with Pauli measurements |
 | 05 | [Quantum LOCAL](05-quantum-local-cirq) | Cirq, autograd | network simulator, light cone, sampling | CHSH separation found by optimisation |
 | 06 | [Rydberg graph states](06-rydberg-graph-states-qutip) | QuTiP | Jaksch CZ gate with noise, graph states | LC orbits make preparation cheaper |
+| 07 | [Research probes](07-research-probes) | QuTiP, PennyLane | seam scan, QSVT check, triangle network, MW counting | peaked-circuit seams, temporal QSVT cost, trilocal gap, degenerate vs ML decoding |
 
 ## How to use
 
@@ -25,6 +27,7 @@ pip install -r requirements.txt
 pytest -q                       # tests
 python basics.py                # basics demo
 python speculative_*.py --quick # speculative experiment, small version
+                                # (07: python <probe>.py --quick)
 ```
 
 Results (plots, JSON, circuit drawings) go to `results/`.

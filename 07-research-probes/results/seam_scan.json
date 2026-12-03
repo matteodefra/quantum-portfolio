@@ -1,0 +1,22 @@
+{
+  "args": {
+    "n": 4,
+    "depth": 3,
+    "seg": 4,
+    "kdepth": 2,
+    "nbip": 6,
+    "seed": 1,
+    "quick": true
+  },
+  "seam_block": 4,
+  "plain": {
+    "peak_prob": 0.9999999999999982,
+    "interior_min_maxcut_S": 9.271773267916504e-15,
+    "max_chi": 4
+  },
+  "braided": {
+    "peak_prob": 0.9999999999999927,
+    "interior_min_maxcut_S": 2.8404087639846995,
+    "max_chi": 16
+  }
+}

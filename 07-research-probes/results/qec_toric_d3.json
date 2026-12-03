@@ -1,0 +1,16 @@
+{
+  "code": "toric",
+  "d": 3,
+  "n": 18,
+  "k": 2,
+  "max_min_weight": 4,
+  "min_weight_histogram": [
+    1,
+    18,
+    108,
+    120,
+    9
+  ],
+  "mw_ambiguous": 87,
+  "dmw_ambiguous": 78
+}

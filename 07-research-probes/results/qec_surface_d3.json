@@ -1,0 +1,15 @@
+{
+  "code": "surface",
+  "d": 3,
+  "n": 13,
+  "k": 1,
+  "max_min_weight": 3,
+  "min_weight_histogram": [
+    1,
+    13,
+    35,
+    15
+  ],
+  "mw_ambiguous": 26,
+  "dmw_ambiguous": 8
+}
